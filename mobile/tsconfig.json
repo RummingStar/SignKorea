@@ -1,0 +1,23 @@
+{
+  "extends": "expo/tsconfig.base",
+  "compilerOptions": {
+    "strict": true,
+    "paths": {
+      "@/*": [
+        "./src/*"
+      ]
+    }
+  },
+  "include": [
+    "src/app/_layout.tsx",
+    "src/app/index.tsx",
+    "src/domain/**/*.ts",
+    "src/application/**/*.ts",
+    "src/adapters/**/*.ts",
+    "src/data/**/*.ts",
+    "src/i18n/**/*.ts",
+    "src/ui/**/*.tsx",
+    "expo-env.d.ts",
+    ".expo/types/**/*.ts"
+  ]
+}
