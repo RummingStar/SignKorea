@@ -1,0 +1,15 @@
+{
+  "name": "signkorea-backend-tooling",
+  "private": true,
+  "version": "0.0.0",
+  "description": "Project-local Cloudflare Wrangler tooling for the planned SignKorea Workers backend.",
+  "scripts": {
+    "test": "vitest run src/validation.test.ts src/demo-catalog.test.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "typescript": "^7.0.2",
+    "vitest": "^5.0.5",
+    "wrangler": "^4.151.3"
+  }
+}

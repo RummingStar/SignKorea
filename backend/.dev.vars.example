@@ -1,0 +1,2 @@
+# Local development only. Never configure this mode on a public Worker.
+APP_MODE=local-demo
